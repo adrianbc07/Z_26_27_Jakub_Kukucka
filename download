@@ -1,0 +1,21 @@
+# MATLAB
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.slxc
+slprj/
+*.mlappinstall
+*.prj~
+
+# Operačné systémy
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Dočasné súbory Office / editorov
+~$*
+*.tmp
+*.bak
+.vscode/
